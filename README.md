@@ -8,7 +8,7 @@ Every module has notes (in `notes/`) and practice work (in `practice/`).
 | Module | Topic | Status |
 |---|---|---|
 | 0 | Lab setup (WSL, VS Code, Git, SSH) | ✅ Done |
-| 1 | Linux & Bash | 🔄 In progress |
+| 1 | Linux & Bash (Lessons 1–2 done) | 🔄 In progress |
 | 2 | Networking basics | ⏳ |
 | 3 | Docker | ⏳ |
 | 4 | Docker Compose | ⏳ |
@@ -24,6 +24,9 @@ Every module has notes (in `notes/`) and practice work (in `practice/`).
 ## Notes
 - [00 – Lab setup](notes/00-lab-setup.md)
 - [01 – Linux: files & navigation](notes/01-linux-files.md)
+- [02 – Linux: permissions, users and groups](notes/02-permissions.md)
+- [02 – Linux: permissions, users and groups](notes/02-permissions.md)
+- [02 – Linux: permissions, users and groups](notes/02-permissions.md)
 
 ## Environment
 - Windows + WSL 2 (Ubuntu)
