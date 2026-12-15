@@ -23,6 +23,7 @@ Every module has notes (in `notes/`) and practice work (in `practice/`).
 
 ## Notes
 - [00 – Lab setup](notes/00-lab-setup.md)
+- [00 – Git workflow: clone, commit, push, fix problems](notes/00-git-workflow.md)
 - [01 – Linux: files & navigation](notes/01-linux-files.md)
 - [02 – Linux: permissions, users and groups](notes/02-permissions.md)
 - [03 – Linux: processes, signals and systemd](notes/03-processes.md)
