@@ -1,0 +1,13 @@
+[Unit]
+Description=My first web service
+After=network.target
+
+[Service]
+User=siam
+WorkingDirectory=/home/siam/devops-lab/practice/webapp
+ExecStart=/usr/bin/python3 -m http.server 9090
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
